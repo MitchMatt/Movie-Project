@@ -70,3 +70,7 @@ By analyzing these datasets, insights into movie performance, financial success,
 - Conduct a thorough financial analysis for upcoming projects, estimating ROI for various budget scenarios.
 - Establish a budget for movie production that supports strategic objectives and financial goals.
 - Implement regular budget reviews to optimize resource allocation and maximize ROI throughout the production process.
+
+## Licence
+
+The code and analysis in this repository are released under the [MIT Licence](LICENSE). The movie budget dataset (`tn.movie_budgets.csv.gz`, from The Numbers) is the property of its original publisher and is not covered by this licence.
